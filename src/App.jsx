@@ -1,7 +1,13 @@
-function App() {
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import Home from './views/home/home.jsx';
 
+function App() {
   return (
-    <p>Hello</p>
+    <Router>
+      <Routes>
+        <Route path="/" element={<Home />} />
+      </Routes>
+    </Router>
   )
 }
 
