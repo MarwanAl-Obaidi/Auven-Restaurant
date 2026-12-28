@@ -1,9 +1,12 @@
 import "./home.css";
+import Hero from "./sections/hero/hero.jsx";
 
 function Home() {
     return (
-        <p>Home</p>
-    )
-};
+        <main>
+            <Hero />
+        </main>
+    );
+}
 
 export default Home;

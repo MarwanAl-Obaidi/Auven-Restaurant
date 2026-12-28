@@ -1,0 +1,64 @@
+/* GOOGLE FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Manrope:wght@400;500;600;700&display=swap');
+
+/* GLOBAL VARIABLES */
+:root {
+    /* Colors */
+    --color-black: #121212;
+    --color-espresso: #292421;
+    --color-copper: #A66B45;
+    --color-bronze: #C5A27E;
+    --color-ivory: #EFE5D8;
+    --color-muted: #B8AA9A;
+
+    /* Typography */
+    --font-heading: 'Bodoni Moda', serif;
+    --font-body: 'Manrope', sans-serif;
+
+    /* Layout */
+    --container-width: 1440px;
+}
+
+/* RESET */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BASE STYLING */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--color-black);
+    color: var(--color-ivory);
+    font-family: var(--font-body);
+}
+
+#root {
+    min-height: 100vh;
+    width: 100%;
+}
+
+/* LINKS */
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* BUTTONS */
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+/* IMAGES */
+img {
+    display: block;
+    max-width: 100%;
+}
